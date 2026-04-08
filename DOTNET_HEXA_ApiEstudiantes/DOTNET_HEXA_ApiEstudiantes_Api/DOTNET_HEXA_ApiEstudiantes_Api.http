@@ -1,0 +1,6 @@
+@DOTNET_HEXA_ApiEstudiantes_Api_HostAddress = http://localhost:5003
+
+GET {{DOTNET_HEXA_ApiEstudiantes_Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
